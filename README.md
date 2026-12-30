@@ -22,11 +22,17 @@ If a letter O sits where the supplier's own list has a number, it is a 0, and it
 
 I wanted a recruiter to be able to click a link, and I did not want to wake up to a bill.
 
-The photo is read on your own phone, so it never gets sent anywhere, and that is also the expensive part done for free. Only the words come to my server, which is a small FastAPI service. A request can only be so long, one visitor can only ask 30 times a minute, and nothing in it calls anything that costs money. When something breaks it writes down what broke and never what was on the note.
+The photo is read on your own phone, so it never gets sent anywhere, and that is also the expensive part done for free. Only the order number and the rows come to my server, which is a small FastAPI service. A request can only be so long, one visitor can only ask 30 times a minute, and nothing in it calls anything that costs money. When something breaks it writes down what broke and never what was on the note.
 
 The tests run by themselves on GitHub every time the code changes, and they build it in Docker as well and check that it answers.
 
 If it stopped working, the first thing I would open is `/api/health`. If that answers then the server is fine and the problem is in the reading.
+
+## Would I let a real pharmacy use it?
+
+Not yet, and [the privacy check](privacy/dpia.pdf) says why. I filled in the Information Commissioner's Office template for it, and it caught me out. I had written on the page that the photo never leaves your phone. True, and every word on it did, including the driver's name. The server was also holding on to visitors' addresses for much longer than the minute it needs them. Both are fixed now, with a test each, and I ran the 50 notes again to make sure it still stops all 41. There is a short [privacy notice](privacy/privacy_notice.md) too.
+
+What I cannot fix from here is the photo sitting in somebody's camera roll. That one is for the pharmacy.
 
 ## What I would not claim
 

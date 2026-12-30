@@ -45,8 +45,9 @@ async def keep_an_eye(request: Request, call_next):
             note_down("too many", path=request.url.path)
             return JSONResponse({"detail": "That is a lot of notes. Give it a minute and try again."}, status_code=429)
         asks.append(start)
-        if len(recent) > 5000:
-            recent.clear()
+        # an address is only needed for a minute, so anybody who has gone quiet is forgotten
+        for other in [v for v, times in recent.items() if start - times[-1] > MINUTE]:
+            del recent[other]
         if int(request.headers.get("content-length") or 0) > BIGGEST * 4:
             return JSONResponse({"detail": "That is too long to be a delivery note."}, status_code=413)
     try:

@@ -108,3 +108,27 @@ def test_the_page_comes_up_and_does_not_get_in_the_way_of_the_checks():
     assert "delivery" in visitor.get("/").text.lower()
     assert visitor.get("/page.js").status_code == 200
     assert visitor.get("/api/health").json()["ok"]
+
+
+def test_it_forgets_an_address_after_a_minute(visitor, monkeypatch):
+    now = [1000.0]
+    monkeypatch.setattr(web.time, "monotonic", lambda: now[0])
+    visitor.post("/api/check", json={"text": "hi"}, headers={"x-forwarded-for": "1.1.1.1"})
+    now[0] += 61
+    visitor.post("/api/check", json={"text": "hi"}, headers={"x-forwarded-for": "2.2.2.2"})
+    assert list(web.recent) == ["2.2.2.2"]
+
+
+def test_the_page_only_sends_what_the_check_needs():
+    """runs the filter from the page itself in node, on a note with people in it."""
+    import json
+    import shutil
+    import subprocess
+    if not shutil.which("node"):
+        pytest.skip("needs node")
+    script = (ROOT / "checker/page/page.js").read_text()
+    start = script.index("const PEOPLE"); end = script.index("let turn")
+    note = GOOD + "\nDriver Joe Bloggs 07700 900123\nReceived by A Person 4 Jan\nTel 01482 000000\njoe@example.com 1"
+    sent = subprocess.run(["node", "-e", script[start:end] + f"console.log(onlyWhatIsNeeded({json.dumps(note)}))"], capture_output=True, text=True, check=True).stdout
+    assert "Joe" not in sent and "Person" not in sent and "01482" not in sent and "@" not in sent
+    assert kinds(sent) == kinds(GOOD) == []

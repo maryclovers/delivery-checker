@@ -57,6 +57,10 @@ async function readWords(image) {
   return (await (await reader).recognize(clean(image))).data.text;
 }
 
+// the check needs the order number and the rows. it does not need the driver's name or anybody's phone number, so those stay on the phone
+const PEOPLE = /\b(driver|received|signed|signature|sign|print name|name|contact|tel|telephone|phone|mobile|mob|email|e-mail)\b|@/i;
+const onlyWhatIsNeeded = text => text.split("\n").filter(line => /\d|PO/.test(line) && !PEOPLE.test(line)).join("\n");
+
 let turn = 0;
 async function check(source) {
   const mine = ++turn;  // if somebody picks another note while this one is being read, this one gives up
@@ -66,7 +70,7 @@ async function check(source) {
   try {
     const image = new Image(); image.src = source; await image.decode();
     const text = await readWords(image);
-    const reply = await fetch("/api/check", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text }) });
+    const reply = await fetch("/api/check", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text: onlyWhatIsNeeded(text) }) });
     const answer = await reply.json();
     if (mine !== turn) return;
     if (!reply.ok) throw new Error(typeof answer.detail === "string" ? answer.detail : "I could not check that one.");
