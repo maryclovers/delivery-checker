@@ -1,0 +1,7 @@
+-r requirements.txt
+uvicorn
+httpx
+pillow
+pytesseract
+numpy
+pytest>=8

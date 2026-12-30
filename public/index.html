@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delivery checker for a medicines store | Clovers Akitoye</title>
+<meta name="description" content="Reads a delivery note from a photo, compares it with the order and asks a person about anything that does not match.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Besley;src:url(besley.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Atkinson;src:url(atkinson-next.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--ground:#e3ebe4;--paper:#f8faf6;--ink:#10302a;--soft:#3f5a53;--rule:#a9bdb2;--green:#1d6a56;--yellow:#ffcc00}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.125rem/1.5 Atkinson,Verdana,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:1.5rem 1.25rem 5rem}
+h1,h2,h3{font-family:Besley,Georgia,serif;font-weight:560;line-height:1.1;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.1rem,6vw,3.6rem);max-width:15ch;margin-top:1rem}
+h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+p{max-width:58ch;margin:.7em 0 0}
+a{color:inherit;text-underline-offset:.2em}
+section{margin-top:3rem;border-top:1.5px solid var(--ink);padding-top:1.25rem}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1rem;margin-top:1.2rem}
+.pick button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:.5rem;background:var(--paper);padding:.7rem;border:1.5px solid var(--rule)}
+.pick button:hover,.pick button[aria-pressed=true]{border-color:var(--ink);outline:1.5px solid var(--ink)}
+.pick img{width:100%;aspect-ratio:124/100;object-fit:cover;object-position:top;display:block}
+button:focus-visible,label:focus-within,a:focus-visible{outline:3px solid var(--green)!important;outline-offset:3px}
+.own{display:inline-block;margin-top:1rem;cursor:pointer;text-decoration:underline;text-underline-offset:.2em;padding:.6rem 0}
+.own input{position:absolute;opacity:0;width:1px;height:1px}
+.say{font-family:Besley,Georgia,serif;font-size:1.25rem;min-height:1.5em}
+ul{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+li{background:var(--paper);padding:.8rem 1rem;border-left:8px solid var(--green)}
+li.ask{border-left-color:var(--yellow)}
+li b{display:block}
+.go{font:600 1.05rem/1.2 Atkinson,sans-serif;color:var(--paper);background:var(--ink);border:0;padding:1rem 1.3rem;min-height:3.2rem;cursor:pointer;margin-top:1.2rem}
+.go:hover{background:var(--green)}
+table{width:100%;border-collapse:collapse;margin-top:1rem}
+th,td{text-align:left;padding:.6rem .8rem .6rem 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--soft)}
+td:nth-child(3){white-space:nowrap}
+mark{background:var(--yellow);color:var(--ink);padding:0 .25em}
+.small{font-size:1rem;color:var(--soft)}
+@media(max-width:560px){th:nth-child(2),td:nth-child(2){display:none}}
+</style>
+</head>
+<body>
+<main>
+<p class="small" style="margin:0"><a href="https://maryclovers.github.io">Clovers Akitoye</a></p>
+<h1>Is this delivery what we ordered?</h1>
+<p>A van turns up at a medicines store with six boxes and a piece of paper. This reads the paper, compares it with the order, and asks you about anything that does not match. Nothing goes into stock until you say yes.</p>
+<p class="small">The orders, suppliers and batch numbers are made up. The photo is read on your own phone and never leaves it.</p>
+
+<section>
+<h2>Pick a delivery note</h2>
+<div class="pick" id="pick">
+<button type="button" data-photo="PO-7008.jpg" aria-pressed="false"><img src="PO-7008.jpg" alt="A clear photo of a delivery note for order PO-7008"><span>A good photo</span></button>
+<button type="button" data-photo="PO-7035.jpg" aria-pressed="false"><img src="PO-7035.jpg" alt="A photo of a delivery note for order PO-7035"><span>Something is wrong with this one</span></button>
+<button type="button" data-photo="PO-7018_rough.jpg" aria-pressed="false"><img src="PO-7018_rough.jpg" alt="A blurry photo of a delivery note for order PO-7018"><span>A bad photo, and something is wrong</span></button>
+</div>
+<label class="own">Or use your own photo<input type="file" accept="image/*" id="own"></label>
+<p class="small" style="margin-top:0">It only knows the made-up orders, so one of yours will come back as unknown. That is the right answer.</p>
+</section>
+
+<section id="result" hidden>
+<h2 id="heading" tabindex="-1">Reading it</h2>
+<p class="say" id="say" aria-live="polite"></p>
+<ul id="list"></ul>
+<button type="button" class="go" id="yes" hidden></button>
+</section>
+
+<section>
+<h2>What runs out first</h2>
+<p>The stock on the shelf, soonest at the top. <mark>Yellow</mark> means under 6 months.</p>
+<table><thead><tr><th>Medicine</th><th>Batch</th><th>Runs out</th><th>Boxes</th></tr></thead><tbody id="stock"></tbody></table>
+</section>
+
+<section>
+<h2>How well does it work?</h2>
+<p>I tested it on 50 made-up notes it had never seen, with 41 mistakes hidden in them, and it stopped all 41. The price is that it also asks about things that were fine, 44 times over those 50 notes, mostly because a letter in a batch number was hard to read. I would take a wasted question over the wrong medicine.</p>
+<p><a href="https://github.com/maryclovers/delivery-checker">The code, and what the first test got wrong</a></p>
+</section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@6/dist/tesseract.min.js" defer></script>
+<script src="page.js" defer></script>
+</body>
+</html>

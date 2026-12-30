@@ -1,0 +1,1477 @@
+{
+ "PO-7001": {
+  "items": [
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "FZ0349X",
+    "boxes": 36
+   },
+   {
+    "name": "Doxycycline 100mg capsules",
+    "batch": "UA9898B",
+    "boxes": 100
+   },
+   {
+    "name": "Amoxicillin 250mg capsules",
+    "batch": "GA0479E",
+    "boxes": 24
+   },
+   {
+    "name": "Salbutamol 100mcg inhaler",
+    "batch": "ZH6897C",
+    "boxes": 48
+   },
+   {
+    "name": "Omeprazole 20mg capsules",
+    "batch": "FP6535W",
+    "boxes": 20
+   }
+  ]
+ },
+ "PO-7002": {
+  "items": [
+   {
+    "name": "Warfarin 1mg tablets",
+    "batch": "ZM2848G",
+    "boxes": 40
+   },
+   {
+    "name": "Atorvastatin 20mg tablets",
+    "batch": "PD9960W",
+    "boxes": 10
+   },
+   {
+    "name": "Omeprazole 20mg capsules",
+    "batch": "WH4109U",
+    "boxes": 48
+   },
+   {
+    "name": "Sertraline 50mg tablets",
+    "batch": "PH0077D",
+    "boxes": 10
+   },
+   {
+    "name": "Furosemide 40mg tablets",
+    "batch": "NL3595J",
+    "boxes": 40
+   },
+   {
+    "name": "Ramipril 5mg capsules",
+    "batch": "GU3370A",
+    "boxes": 24
+   }
+  ]
+ },
+ "PO-7003": {
+  "items": [
+   {
+    "name": "Levothyroxine 25mcg tablets",
+    "batch": "MP0748E",
+    "boxes": 36
+   },
+   {
+    "name": "Amoxicillin 250mg capsules",
+    "batch": "MH0048F",
+    "boxes": 60
+   },
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "DP0491N",
+    "boxes": 24
+   },
+   {
+    "name": "Lansoprazole 30mg capsules",
+    "batch": "AT9995V",
+    "boxes": 40
+   }
+  ]
+ },
+ "PO-7004": {
+  "items": [
+   {
+    "name": "Ramipril 2.5mg capsules",
+    "batch": "PR9760J",
+    "boxes": 10
+   },
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "EB1278M",
+    "boxes": 48
+   },
+   {
+    "name": "Amoxicillin 250mg capsules",
+    "batch": "ET3108J",
+    "boxes": 12
+   },
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "XX7771M",
+    "boxes": 60
+   }
+  ]
+ },
+ "PO-7005": {
+  "items": [
+   {
+    "name": "Levothyroxine 100mcg tablets",
+    "batch": "XA9143G",
+    "boxes": 5
+   },
+   {
+    "name": "Atorvastatin 20mg tablets",
+    "batch": "JN7592Y",
+    "boxes": 12
+   },
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "KN6140F",
+    "boxes": 24
+   },
+   {
+    "name": "Amoxicillin 250mg capsules",
+    "batch": "RC7381D",
+    "boxes": 24
+   },
+   {
+    "name": "Salbutamol 100mcg inhaler",
+    "batch": "RH9831D",
+    "boxes": 10
+   },
+   {
+    "name": "Doxycycline 100mg capsules",
+    "batch": "DE3988E",
+    "boxes": 60
+   }
+  ]
+ },
+ "PO-7006": {
+  "items": [
+   {
+    "name": "Metformin 850mg tablets",
+    "batch": "JR3074K",
+    "boxes": 60
+   },
+   {
+    "name": "Levothyroxine 25mcg tablets",
+    "batch": "XP7702G",
+    "boxes": 36
+   },
+   {
+    "name": "Furosemide 40mg tablets",
+    "batch": "GU5931J",
+    "boxes": 36
+   },
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "VW5691R",
+    "boxes": 10
+   },
+   {
+    "name": "Ramipril 2.5mg capsules",
+    "batch": "XM5430L",
+    "boxes": 48
+   },
+   {
+    "name": "Ceftriaxone 1g injection",
+    "batch": "JU8687E",
+    "boxes": 40
+   }
+  ]
+ },
+ "PO-7007": {
+  "items": [
+   {
+    "name": "Amoxicillin 250mg capsules",
+    "batch": "XC7317Z",
+    "boxes": 100
+   },
+   {
+    "name": "Prednisolone 5mg tablets",
+    "batch": "NL8841W",
+    "boxes": 100
+   },
+   {
+    "name": "Levothyroxine 100mcg tablets",
+    "batch": "PN8616P",
+    "boxes": 24
+   },
+   {
+    "name": "Sertraline 50mg tablets",
+    "batch": "AP8781X",
+    "boxes": 60
+   }
+  ]
+ },
+ "PO-7008": {
+  "items": [
+   {
+    "name": "Atorvastatin 40mg tablets",
+    "batch": "NX8568R",
+    "boxes": 24
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "AD3455F",
+    "boxes": 20
+   },
+   {
+    "name": "Atorvastatin 20mg tablets",
+    "batch": "RR0547A",
+    "boxes": 5
+   },
+   {
+    "name": "Warfarin 1mg tablets",
+    "batch": "CW2127K",
+    "boxes": 40
+   }
+  ]
+ },
+ "PO-7009": {
+  "items": [
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "AE4158Z",
+    "boxes": 24
+   },
+   {
+    "name": "Warfarin 5mg tablets",
+    "batch": "JU2462Z",
+    "boxes": 12
+   },
+   {
+    "name": "Metformin 850mg tablets",
+    "batch": "PU8063N",
+    "boxes": 36
+   },
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "UM3761D",
+    "boxes": 20
+   },
+   {
+    "name": "Prednisolone 5mg tablets",
+    "batch": "WJ2097T",
+    "boxes": 10
+   },
+   {
+    "name": "Atorvastatin 20mg tablets",
+    "batch": "JJ6180X",
+    "boxes": 24
+   }
+  ]
+ },
+ "PO-7010": {
+  "items": [
+   {
+    "name": "Lansoprazole 30mg capsules",
+    "batch": "NM3830M",
+    "boxes": 100
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "JR0755B",
+    "boxes": 20
+   },
+   {
+    "name": "Atorvastatin 40mg tablets",
+    "batch": "UM9914A",
+    "boxes": 48
+   },
+   {
+    "name": "Paracetamol 500mg tablets",
+    "batch": "LW5953N",
+    "boxes": 48
+   },
+   {
+    "name": "Ramipril 5mg capsules",
+    "batch": "CZ8770R",
+    "boxes": 36
+   },
+   {
+    "name": "Warfarin 5mg tablets",
+    "batch": "XJ8598C",
+    "boxes": 60
+   }
+  ]
+ },
+ "PO-7011": {
+  "items": [
+   {
+    "name": "Atorvastatin 20mg tablets",
+    "batch": "WE5627Y",
+    "boxes": 12
+   },
+   {
+    "name": "Levothyroxine 25mcg tablets",
+    "batch": "JB1111R",
+    "boxes": 100
+   },
+   {
+    "name": "Atorvastatin 40mg tablets",
+    "batch": "JE6994Y",
+    "boxes": 24
+   },
+   {
+    "name": "Omeprazole 20mg capsules",
+    "batch": "RZ7962R",
+    "boxes": 36
+   },
+   {
+    "name": "Ceftriaxone 1g injection",
+    "batch": "YG7885F",
+    "boxes": 20
+   },
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "PF2856G",
+    "boxes": 24
+   }
+  ]
+ },
+ "PO-7012": {
+  "items": [
+   {
+    "name": "Atorvastatin 20mg tablets",
+    "batch": "TM6613M",
+    "boxes": 60
+   },
+   {
+    "name": "Sertraline 50mg tablets",
+    "batch": "WJ0180F",
+    "boxes": 48
+   },
+   {
+    "name": "Atorvastatin 40mg tablets",
+    "batch": "PB7025F",
+    "boxes": 40
+   },
+   {
+    "name": "Levothyroxine 25mcg tablets",
+    "batch": "AP8203D",
+    "boxes": 10
+   },
+   {
+    "name": "Prednisolone 5mg tablets",
+    "batch": "JY6083P",
+    "boxes": 24
+   },
+   {
+    "name": "Ramipril 5mg capsules",
+    "batch": "YT6732D",
+    "boxes": 60
+   }
+  ]
+ },
+ "PO-7013": {
+  "items": [
+   {
+    "name": "Amoxicillin 250mg capsules",
+    "batch": "RN4883G",
+    "boxes": 12
+   },
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "DF9075K",
+    "boxes": 60
+   },
+   {
+    "name": "Salbutamol 100mcg inhaler",
+    "batch": "ZE3677P",
+    "boxes": 5
+   },
+   {
+    "name": "Prednisolone 5mg tablets",
+    "batch": "EB5947Y",
+    "boxes": 10
+   },
+   {
+    "name": "Amoxicillin 500mg capsules",
+    "batch": "EY6802G",
+    "boxes": 36
+   }
+  ]
+ },
+ "PO-7014": {
+  "items": [
+   {
+    "name": "Amoxicillin 250mg capsules",
+    "batch": "RB6855M",
+    "boxes": 48
+   },
+   {
+    "name": "Atorvastatin 40mg tablets",
+    "batch": "VY1975L",
+    "boxes": 36
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "EV9278G",
+    "boxes": 5
+   },
+   {
+    "name": "Levothyroxine 25mcg tablets",
+    "batch": "MR3053F",
+    "boxes": 5
+   },
+   {
+    "name": "Salbutamol 100mcg inhaler",
+    "batch": "JD5056B",
+    "boxes": 20
+   },
+   {
+    "name": "Ramipril 2.5mg capsules",
+    "batch": "TG9614U",
+    "boxes": 12
+   }
+  ]
+ },
+ "PO-7015": {
+  "items": [
+   {
+    "name": "Ramipril 2.5mg capsules",
+    "batch": "AX1226U",
+    "boxes": 60
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "EG1916E",
+    "boxes": 36
+   },
+   {
+    "name": "Amoxicillin 500mg capsules",
+    "batch": "WH8414N",
+    "boxes": 10
+   },
+   {
+    "name": "Salbutamol 100mcg inhaler",
+    "batch": "KD4481F",
+    "boxes": 24
+   }
+  ]
+ },
+ "PO-7016": {
+  "items": [
+   {
+    "name": "Doxycycline 100mg capsules",
+    "batch": "KH5617C",
+    "boxes": 48
+   },
+   {
+    "name": "Amoxicillin 500mg capsules",
+    "batch": "UR2134B",
+    "boxes": 12
+   },
+   {
+    "name": "Ceftriaxone 1g injection",
+    "batch": "ZJ1217Y",
+    "boxes": 5
+   },
+   {
+    "name": "Amoxicillin 250mg capsules",
+    "batch": "AW4431A",
+    "boxes": 20
+   },
+   {
+    "name": "Omeprazole 20mg capsules",
+    "batch": "KL2781V",
+    "boxes": 24
+   }
+  ]
+ },
+ "PO-7017": {
+  "items": [
+   {
+    "name": "Salbutamol 100mcg inhaler",
+    "batch": "GX3221N",
+    "boxes": 100
+   },
+   {
+    "name": "Warfarin 1mg tablets",
+    "batch": "PF7618U",
+    "boxes": 5
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "AE3709K",
+    "boxes": 40
+   },
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "HP2441T",
+    "boxes": 36
+   },
+   {
+    "name": "Metformin 850mg tablets",
+    "batch": "HX4986V",
+    "boxes": 5
+   },
+   {
+    "name": "Doxycycline 100mg capsules",
+    "batch": "LZ9306D",
+    "boxes": 100
+   }
+  ]
+ },
+ "PO-7018": {
+  "items": [
+   {
+    "name": "Ramipril 2.5mg capsules",
+    "batch": "UN3055B",
+    "boxes": 20
+   },
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "PX4236A",
+    "boxes": 40
+   },
+   {
+    "name": "Paracetamol 500mg tablets",
+    "batch": "CK7417X",
+    "boxes": 24
+   },
+   {
+    "name": "Omeprazole 20mg capsules",
+    "batch": "TC4805M",
+    "boxes": 24
+   }
+  ]
+ },
+ "PO-7019": {
+  "items": [
+   {
+    "name": "Levothyroxine 25mcg tablets",
+    "batch": "ZZ2213R",
+    "boxes": 10
+   },
+   {
+    "name": "Levothyroxine 100mcg tablets",
+    "batch": "ZB9499C",
+    "boxes": 36
+   },
+   {
+    "name": "Prednisolone 5mg tablets",
+    "batch": "LU3599A",
+    "boxes": 36
+   },
+   {
+    "name": "Doxycycline 100mg capsules",
+    "batch": "GG0050B",
+    "boxes": 24
+   },
+   {
+    "name": "Ramipril 5mg capsules",
+    "batch": "NU1292P",
+    "boxes": 12
+   }
+  ]
+ },
+ "PO-7020": {
+  "items": [
+   {
+    "name": "Prednisolone 5mg tablets",
+    "batch": "AG9367R",
+    "boxes": 36
+   },
+   {
+    "name": "Levothyroxine 25mcg tablets",
+    "batch": "TK9596H",
+    "boxes": 36
+   },
+   {
+    "name": "Ibuprofen 400mg tablets",
+    "batch": "GY6168B",
+    "boxes": 24
+   },
+   {
+    "name": "Ramipril 5mg capsules",
+    "batch": "UR0838P",
+    "boxes": 36
+   },
+   {
+    "name": "Atorvastatin 20mg tablets",
+    "batch": "NE5663F",
+    "boxes": 12
+   },
+   {
+    "name": "Ceftriaxone 1g injection",
+    "batch": "BP9905R",
+    "boxes": 5
+   }
+  ]
+ },
+ "PO-7021": {
+  "items": [
+   {
+    "name": "Paracetamol 500mg tablets",
+    "batch": "DB4501N",
+    "boxes": 36
+   },
+   {
+    "name": "Omeprazole 20mg capsules",
+    "batch": "TP4528F",
+    "boxes": 100
+   },
+   {
+    "name": "Prednisolone 5mg tablets",
+    "batch": "CU7736K",
+    "boxes": 48
+   },
+   {
+    "name": "Lansoprazole 30mg capsules",
+    "batch": "FN0490W",
+    "boxes": 24
+   }
+  ]
+ },
+ "PO-7022": {
+  "items": [
+   {
+    "name": "Ramipril 2.5mg capsules",
+    "batch": "AP7091R",
+    "boxes": 36
+   },
+   {
+    "name": "Amoxicillin 250mg capsules",
+    "batch": "UD0186A",
+    "boxes": 20
+   },
+   {
+    "name": "Warfarin 1mg tablets",
+    "batch": "WB0909D",
+    "boxes": 40
+   },
+   {
+    "name": "Amoxicillin 500mg capsules",
+    "batch": "UN9124P",
+    "boxes": 5
+   },
+   {
+    "name": "Salbutamol 100mcg inhaler",
+    "batch": "JD8725D",
+    "boxes": 48
+   }
+  ]
+ },
+ "PO-7023": {
+  "items": [
+   {
+    "name": "Atorvastatin 20mg tablets",
+    "batch": "MR5921M",
+    "boxes": 24
+   },
+   {
+    "name": "Furosemide 40mg tablets",
+    "batch": "XM9807N",
+    "boxes": 100
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "TL6774M",
+    "boxes": 20
+   },
+   {
+    "name": "Levothyroxine 100mcg tablets",
+    "batch": "HX1382R",
+    "boxes": 48
+   }
+  ]
+ },
+ "PO-7024": {
+  "items": [
+   {
+    "name": "Atorvastatin 40mg tablets",
+    "batch": "WJ2406D",
+    "boxes": 40
+   },
+   {
+    "name": "Warfarin 1mg tablets",
+    "batch": "KH4334D",
+    "boxes": 12
+   },
+   {
+    "name": "Furosemide 40mg tablets",
+    "batch": "LK9527A",
+    "boxes": 100
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "TL2872N",
+    "boxes": 20
+   },
+   {
+    "name": "Doxycycline 100mg capsules",
+    "batch": "LP5334C",
+    "boxes": 24
+   }
+  ]
+ },
+ "PO-7025": {
+  "items": [
+   {
+    "name": "Atorvastatin 20mg tablets",
+    "batch": "GJ9883G",
+    "boxes": 36
+   },
+   {
+    "name": "Warfarin 5mg tablets",
+    "batch": "RC2661Y",
+    "boxes": 60
+   },
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "MW6821U",
+    "boxes": 60
+   },
+   {
+    "name": "Lansoprazole 30mg capsules",
+    "batch": "DH7064N",
+    "boxes": 24
+   },
+   {
+    "name": "Doxycycline 100mg capsules",
+    "batch": "BK7417K",
+    "boxes": 36
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "BJ0217M",
+    "boxes": 5
+   }
+  ]
+ },
+ "PO-7026": {
+  "items": [
+   {
+    "name": "Levothyroxine 25mcg tablets",
+    "batch": "YL5237E",
+    "boxes": 36
+   },
+   {
+    "name": "Ramipril 5mg capsules",
+    "batch": "EM4047X",
+    "boxes": 60
+   },
+   {
+    "name": "Lansoprazole 30mg capsules",
+    "batch": "ZJ7258U",
+    "boxes": 48
+   },
+   {
+    "name": "Salbutamol 100mcg inhaler",
+    "batch": "BG6666V",
+    "boxes": 48
+   }
+  ]
+ },
+ "PO-7027": {
+  "items": [
+   {
+    "name": "Warfarin 1mg tablets",
+    "batch": "FA3671U",
+    "boxes": 5
+   },
+   {
+    "name": "Warfarin 5mg tablets",
+    "batch": "WM7649U",
+    "boxes": 12
+   },
+   {
+    "name": "Paracetamol 500mg tablets",
+    "batch": "WN7008T",
+    "boxes": 12
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "AN5943M",
+    "boxes": 24
+   },
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "EF7508X",
+    "boxes": 24
+   },
+   {
+    "name": "Atorvastatin 20mg tablets",
+    "batch": "ML6174F",
+    "boxes": 20
+   }
+  ]
+ },
+ "PO-7028": {
+  "items": [
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "PY0191R",
+    "boxes": 48
+   },
+   {
+    "name": "Levothyroxine 25mcg tablets",
+    "batch": "KE4446F",
+    "boxes": 48
+   },
+   {
+    "name": "Warfarin 1mg tablets",
+    "batch": "GK9278H",
+    "boxes": 10
+   },
+   {
+    "name": "Lansoprazole 30mg capsules",
+    "batch": "PZ8769J",
+    "boxes": 48
+   },
+   {
+    "name": "Salbutamol 100mcg inhaler",
+    "batch": "AZ6972N",
+    "boxes": 40
+   }
+  ]
+ },
+ "PO-7029": {
+  "items": [
+   {
+    "name": "Ceftriaxone 1g injection",
+    "batch": "ZP5196G",
+    "boxes": 60
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "TR9854B",
+    "boxes": 20
+   },
+   {
+    "name": "Warfarin 5mg tablets",
+    "batch": "XN4026G",
+    "boxes": 36
+   },
+   {
+    "name": "Sertraline 50mg tablets",
+    "batch": "GZ9591B",
+    "boxes": 20
+   },
+   {
+    "name": "Atorvastatin 40mg tablets",
+    "batch": "HW3433U",
+    "boxes": 10
+   }
+  ]
+ },
+ "PO-7030": {
+  "items": [
+   {
+    "name": "Ramipril 5mg capsules",
+    "batch": "ZF6077H",
+    "boxes": 40
+   },
+   {
+    "name": "Amoxicillin 500mg capsules",
+    "batch": "ZF5265R",
+    "boxes": 12
+   },
+   {
+    "name": "Warfarin 1mg tablets",
+    "batch": "WD2413U",
+    "boxes": 40
+   },
+   {
+    "name": "Metformin 850mg tablets",
+    "batch": "XM8128J",
+    "boxes": 60
+   },
+   {
+    "name": "Levothyroxine 25mcg tablets",
+    "batch": "AC3915A",
+    "boxes": 5
+   },
+   {
+    "name": "Prednisolone 5mg tablets",
+    "batch": "EC2693Y",
+    "boxes": 40
+   }
+  ]
+ },
+ "PO-7031": {
+  "items": [
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "MH2598Z",
+    "boxes": 20
+   },
+   {
+    "name": "Levothyroxine 100mcg tablets",
+    "batch": "EK5783A",
+    "boxes": 20
+   },
+   {
+    "name": "Ramipril 2.5mg capsules",
+    "batch": "GR9526H",
+    "boxes": 100
+   },
+   {
+    "name": "Amoxicillin 250mg capsules",
+    "batch": "WN7743Z",
+    "boxes": 36
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "CL3031E",
+    "boxes": 24
+   },
+   {
+    "name": "Furosemide 40mg tablets",
+    "batch": "KH4195P",
+    "boxes": 20
+   }
+  ]
+ },
+ "PO-7032": {
+  "items": [
+   {
+    "name": "Furosemide 40mg tablets",
+    "batch": "EN9484E",
+    "boxes": 20
+   },
+   {
+    "name": "Ramipril 5mg capsules",
+    "batch": "DH5165B",
+    "boxes": 24
+   },
+   {
+    "name": "Ceftriaxone 1g injection",
+    "batch": "JN1414A",
+    "boxes": 48
+   },
+   {
+    "name": "Sertraline 50mg tablets",
+    "batch": "ZH0592F",
+    "boxes": 10
+   }
+  ]
+ },
+ "PO-7033": {
+  "items": [
+   {
+    "name": "Salbutamol 100mcg inhaler",
+    "batch": "HH1424Y",
+    "boxes": 36
+   },
+   {
+    "name": "Furosemide 40mg tablets",
+    "batch": "TB4346K",
+    "boxes": 5
+   },
+   {
+    "name": "Atorvastatin 40mg tablets",
+    "batch": "TL6365X",
+    "boxes": 12
+   },
+   {
+    "name": "Sertraline 50mg tablets",
+    "batch": "JD4438B",
+    "boxes": 24
+   },
+   {
+    "name": "Atorvastatin 20mg tablets",
+    "batch": "LJ0372Y",
+    "boxes": 20
+   },
+   {
+    "name": "Amoxicillin 500mg capsules",
+    "batch": "VR6242U",
+    "boxes": 24
+   }
+  ]
+ },
+ "PO-7034": {
+  "items": [
+   {
+    "name": "Ramipril 5mg capsules",
+    "batch": "RN0036Y",
+    "boxes": 10
+   },
+   {
+    "name": "Metformin 850mg tablets",
+    "batch": "DV1737Z",
+    "boxes": 10
+   },
+   {
+    "name": "Atorvastatin 40mg tablets",
+    "batch": "KD9322U",
+    "boxes": 48
+   },
+   {
+    "name": "Prednisolone 5mg tablets",
+    "batch": "RA5187E",
+    "boxes": 36
+   },
+   {
+    "name": "Sertraline 50mg tablets",
+    "batch": "FK8747V",
+    "boxes": 20
+   },
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "ED3852D",
+    "boxes": 20
+   }
+  ]
+ },
+ "PO-7035": {
+  "items": [
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "CW7322N",
+    "boxes": 48
+   },
+   {
+    "name": "Amoxicillin 500mg capsules",
+    "batch": "WB8963U",
+    "boxes": 48
+   },
+   {
+    "name": "Prednisolone 5mg tablets",
+    "batch": "JF0327B",
+    "boxes": 36
+   },
+   {
+    "name": "Furosemide 40mg tablets",
+    "batch": "HZ1728D",
+    "boxes": 60
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "ME5576J",
+    "boxes": 12
+   }
+  ]
+ },
+ "PO-7036": {
+  "items": [
+   {
+    "name": "Amoxicillin 500mg capsules",
+    "batch": "XL1265R",
+    "boxes": 40
+   },
+   {
+    "name": "Paracetamol 500mg tablets",
+    "batch": "HK8189T",
+    "boxes": 40
+   },
+   {
+    "name": "Atorvastatin 40mg tablets",
+    "batch": "EP6497C",
+    "boxes": 100
+   },
+   {
+    "name": "Lansoprazole 30mg capsules",
+    "batch": "UW5495Z",
+    "boxes": 5
+   },
+   {
+    "name": "Ibuprofen 400mg tablets",
+    "batch": "DU4842X",
+    "boxes": 10
+   },
+   {
+    "name": "Levothyroxine 25mcg tablets",
+    "batch": "BX3622F",
+    "boxes": 20
+   }
+  ]
+ },
+ "PO-7037": {
+  "items": [
+   {
+    "name": "Amoxicillin 250mg capsules",
+    "batch": "HN4982V",
+    "boxes": 12
+   },
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "NU5979T",
+    "boxes": 24
+   },
+   {
+    "name": "Levothyroxine 100mcg tablets",
+    "batch": "CA3009P",
+    "boxes": 100
+   },
+   {
+    "name": "Levothyroxine 25mcg tablets",
+    "batch": "HZ5323P",
+    "boxes": 24
+   }
+  ]
+ },
+ "PO-7038": {
+  "items": [
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "GA1263X",
+    "boxes": 5
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "NF0739X",
+    "boxes": 100
+   },
+   {
+    "name": "Atorvastatin 20mg tablets",
+    "batch": "FL7051N",
+    "boxes": 36
+   },
+   {
+    "name": "Ramipril 5mg capsules",
+    "batch": "DW1876Z",
+    "boxes": 20
+   },
+   {
+    "name": "Sertraline 50mg tablets",
+    "batch": "WV8482C",
+    "boxes": 40
+   }
+  ]
+ },
+ "PO-7039": {
+  "items": [
+   {
+    "name": "Atorvastatin 40mg tablets",
+    "batch": "PX6726L",
+    "boxes": 48
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "KB6676P",
+    "boxes": 20
+   },
+   {
+    "name": "Atorvastatin 20mg tablets",
+    "batch": "PV3287G",
+    "boxes": 48
+   },
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "JR0950U",
+    "boxes": 5
+   },
+   {
+    "name": "Metformin 850mg tablets",
+    "batch": "DV8204P",
+    "boxes": 40
+   }
+  ]
+ },
+ "PO-7040": {
+  "items": [
+   {
+    "name": "Prednisolone 5mg tablets",
+    "batch": "VD4407E",
+    "boxes": 100
+   },
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "PN0402C",
+    "boxes": 12
+   },
+   {
+    "name": "Paracetamol 500mg tablets",
+    "batch": "ZK2130X",
+    "boxes": 60
+   },
+   {
+    "name": "Sertraline 50mg tablets",
+    "batch": "XL0195L",
+    "boxes": 12
+   }
+  ]
+ },
+ "PO-7041": {
+  "items": [
+   {
+    "name": "Furosemide 40mg tablets",
+    "batch": "EL6375M",
+    "boxes": 24
+   },
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "AV3223Z",
+    "boxes": 40
+   },
+   {
+    "name": "Paracetamol 500mg tablets",
+    "batch": "MC4379V",
+    "boxes": 60
+   },
+   {
+    "name": "Atorvastatin 40mg tablets",
+    "batch": "HC2709D",
+    "boxes": 10
+   },
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "PL3492D",
+    "boxes": 5
+   }
+  ]
+ },
+ "PO-7042": {
+  "items": [
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "TC9631G",
+    "boxes": 60
+   },
+   {
+    "name": "Atorvastatin 40mg tablets",
+    "batch": "MW9454N",
+    "boxes": 40
+   },
+   {
+    "name": "Sertraline 50mg tablets",
+    "batch": "PR6763D",
+    "boxes": 24
+   },
+   {
+    "name": "Doxycycline 100mg capsules",
+    "batch": "CG4519U",
+    "boxes": 20
+   }
+  ]
+ },
+ "PO-7043": {
+  "items": [
+   {
+    "name": "Doxycycline 100mg capsules",
+    "batch": "RD0054B",
+    "boxes": 5
+   },
+   {
+    "name": "Amoxicillin 500mg capsules",
+    "batch": "ZN8042Y",
+    "boxes": 60
+   },
+   {
+    "name": "Sertraline 50mg tablets",
+    "batch": "ML2649K",
+    "boxes": 100
+   },
+   {
+    "name": "Ramipril 2.5mg capsules",
+    "batch": "VD4854Z",
+    "boxes": 10
+   },
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "NJ0196G",
+    "boxes": 10
+   },
+   {
+    "name": "Amlodipine 10mg tablets",
+    "batch": "PC3385H",
+    "boxes": 10
+   }
+  ]
+ },
+ "PO-7044": {
+  "items": [
+   {
+    "name": "Ramipril 5mg capsules",
+    "batch": "XU7617U",
+    "boxes": 20
+   },
+   {
+    "name": "Ibuprofen 400mg tablets",
+    "batch": "RH9825V",
+    "boxes": 48
+   },
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "PC2151G",
+    "boxes": 12
+   },
+   {
+    "name": "Levothyroxine 25mcg tablets",
+    "batch": "LZ9906T",
+    "boxes": 12
+   },
+   {
+    "name": "Ramipril 2.5mg capsules",
+    "batch": "RJ0046X",
+    "boxes": 100
+   }
+  ]
+ },
+ "PO-7045": {
+  "items": [
+   {
+    "name": "Ibuprofen 400mg tablets",
+    "batch": "YU4702Y",
+    "boxes": 5
+   },
+   {
+    "name": "Furosemide 40mg tablets",
+    "batch": "FD2944M",
+    "boxes": 10
+   },
+   {
+    "name": "Metformin 850mg tablets",
+    "batch": "JF2683U",
+    "boxes": 40
+   },
+   {
+    "name": "Warfarin 5mg tablets",
+    "batch": "DE0603W",
+    "boxes": 12
+   },
+   {
+    "name": "Lansoprazole 30mg capsules",
+    "batch": "BT0712U",
+    "boxes": 10
+   }
+  ]
+ },
+ "PO-7046": {
+  "items": [
+   {
+    "name": "Atorvastatin 20mg tablets",
+    "batch": "HK3505C",
+    "boxes": 48
+   },
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "CU1106W",
+    "boxes": 20
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "PR3205W",
+    "boxes": 5
+   },
+   {
+    "name": "Ibuprofen 400mg tablets",
+    "batch": "CP5869E",
+    "boxes": 100
+   },
+   {
+    "name": "Paracetamol 500mg tablets",
+    "batch": "BA7786Z",
+    "boxes": 5
+   },
+   {
+    "name": "Furosemide 40mg tablets",
+    "batch": "LL7787M",
+    "boxes": 5
+   }
+  ]
+ },
+ "PO-7047": {
+  "items": [
+   {
+    "name": "Levothyroxine 25mcg tablets",
+    "batch": "UB7657T",
+    "boxes": 60
+   },
+   {
+    "name": "Prednisolone 5mg tablets",
+    "batch": "UW0664P",
+    "boxes": 24
+   },
+   {
+    "name": "Ramipril 2.5mg capsules",
+    "batch": "AH7772X",
+    "boxes": 40
+   },
+   {
+    "name": "Omeprazole 20mg capsules",
+    "batch": "FW2108F",
+    "boxes": 10
+   },
+   {
+    "name": "Levothyroxine 100mcg tablets",
+    "batch": "BB6157B",
+    "boxes": 10
+   }
+  ]
+ },
+ "PO-7048": {
+  "items": [
+   {
+    "name": "Furosemide 40mg tablets",
+    "batch": "HX6438A",
+    "boxes": 5
+   },
+   {
+    "name": "Paracetamol 500mg tablets",
+    "batch": "DR4331D",
+    "boxes": 5
+   },
+   {
+    "name": "Ramipril 5mg capsules",
+    "batch": "FW4020X",
+    "boxes": 10
+   },
+   {
+    "name": "Ibuprofen 400mg tablets",
+    "batch": "MP3896N",
+    "boxes": 36
+   }
+  ]
+ },
+ "PO-7049": {
+  "items": [
+   {
+    "name": "Paracetamol 500mg tablets",
+    "batch": "AW2659Y",
+    "boxes": 100
+   },
+   {
+    "name": "Amlodipine 5mg tablets",
+    "batch": "ZR8696P",
+    "boxes": 40
+   },
+   {
+    "name": "Prednisolone 5mg tablets",
+    "batch": "PD5088Y",
+    "boxes": 10
+   },
+   {
+    "name": "Atorvastatin 40mg tablets",
+    "batch": "VF7236L",
+    "boxes": 40
+   },
+   {
+    "name": "Doxycycline 100mg capsules",
+    "batch": "GT1047H",
+    "boxes": 60
+   },
+   {
+    "name": "Warfarin 5mg tablets",
+    "batch": "JL0512B",
+    "boxes": 100
+   }
+  ]
+ },
+ "PO-7050": {
+  "items": [
+   {
+    "name": "Amoxicillin 500mg capsules",
+    "batch": "KM5064X",
+    "boxes": 20
+   },
+   {
+    "name": "Amoxicillin 250mg capsules",
+    "batch": "MY7915G",
+    "boxes": 10
+   },
+   {
+    "name": "Ramipril 2.5mg capsules",
+    "batch": "JH4598C",
+    "boxes": 40
+   },
+   {
+    "name": "Metformin 500mg tablets",
+    "batch": "HP5100V",
+    "boxes": 48
+   }
+  ]
+ }
+}
