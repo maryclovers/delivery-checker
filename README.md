@@ -1,10 +1,10 @@
 # Delivery checker for a medicines store
 
-A van pulls up at the back of a pharmacy store with six boxes and a piece of paper. Somebody has to check that paper against the order before anything goes on a shelf. Is it the right strength, is it the right batch, does it run out next month? I spent part of my internship year at the Central Medical Stores in Abuja, so I know that this is slow, it is boring, and it really matters, because a box of Warfarin 5mg looks an awful lot like a box of Warfarin 1mg.
+A van pulls up at the back of a pharmacy store with six boxes and a piece of paper. Somebody has to check that paper against the order before anything goes on a shelf. Is it the right strength, is it the right batch, does it run out next month? I spent part of my internship year at the Central Medical Stores in Abuja, so this is the job I had in mind. It really matters, because a box of Warfarin 5mg looks an awful lot like a box of Warfarin 1mg.
 
 So I built something that reads a photo of the paper, compares it with the order and asks a person about anything that does not match. Nothing goes into stock until somebody says yes.
 
-[Try it on your phone](DEMO_LINK). There are three photos to pick from. The orders and suppliers are made up.
+The orders and suppliers are made up.
 
 ## Does it work?
 
