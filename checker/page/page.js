@@ -10,14 +10,19 @@ const stock = [
   { name: "Amoxicillin 500mg capsules", batch: "GR7742B", expiry: "2028-02-01", boxes: 22 },
 ];
 
+// the shelf, soonest at the top. a full bar is two years
 function showStock() {
   stock.sort((a, b) => a.expiry < b.expiry ? -1 : 1);
   $("stock").replaceChildren(...stock.map(s => {
-    const row = document.createElement("tr"), days = (new Date(s.expiry) - today) / 864e5;
-    [s.name, s.batch, month(s.expiry), s.boxes].forEach((text, n) => {
-      const cell = row.insertCell(), target = n === 2 && days < 180 ? cell.appendChild(document.createElement("mark")) : cell;
-      target.textContent = text;
-    });
+    const row = document.createElement("li"), days = (new Date(s.expiry) - today) / 864e5;
+    const name = document.createElement("b"), when = document.createElement("span"), what = document.createElement("span"), life = document.createElement("div");
+    name.textContent = s.name;
+    when.textContent = month(s.expiry);
+    what.textContent = `${s.boxes} boxes, batch ${s.batch}`;
+    life.className = days < 180 ? "life soon" : "life";
+    life.append(document.createElement("i"));
+    life.style.setProperty("--w", Math.max(4, Math.min(100, days / 7.3)) + "%");
+    row.append(name, when, what, life);
     return row;
   }));
 }
@@ -51,9 +56,12 @@ function clean(image) {
   return big;
 }
 
+// how far it has got. loading is the first third, reading is the rest
+const far = ({ status, progress }) => { $("meter").style.width = (status === "recognizing text" ? 33 + progress * 67 : Math.max(parseFloat($("meter").style.width) || 0, progress * 33)) + "%"; };
+
 let reader;  // it is a few megabytes, so it only gets fetched when somebody picks a note
 async function readWords(image) {
-  reader ??= Tesseract.createWorker("eng").then(async w => { await w.setParameters({ tessedit_pageseg_mode: "6", preserve_interword_spaces: "1" }); return w; });
+  reader ??= Tesseract.createWorker("eng", 1, { logger: far }).then(async w => { await w.setParameters({ tessedit_pageseg_mode: "6", preserve_interword_spaces: "1" }); return w; });
   return (await (await reader).recognize(clean(image))).data.text;
 }
 
@@ -61,7 +69,8 @@ let turn = 0;
 async function check(source) {
   const mine = ++turn;  // if somebody picks another note while this one is being read, this one gives up
   $("result").hidden = false; $("list").replaceChildren(); $("yes").hidden = true;
-  $("heading").textContent = "Reading it"; $("say").textContent = "This takes about 10 seconds the first time.";
+  $("heading").textContent = "Reading it"; $("say").textContent = "About 10 seconds the first time.";
+  $("shot").src = source; $("meter").style.width = "0"; $("desk").classList.add("reading");
   $("result").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   try {
     const image = new Image(); image.src = source; await image.decode();
@@ -73,19 +82,21 @@ async function check(source) {
     show(answer);
   } catch (problem) {
     if (mine !== turn) return;
-    reader = undefined;
+    reader = undefined; $("desk").classList.remove("reading");
     $("heading").textContent = "I could not read that"; $("say").textContent = problem.message || "Try another photo.";
   }
 }
 
 function show({ order, problems, ready }) {
+  $("desk").classList.remove("reading");
   $("heading").textContent = problems.length ? `${problems.length} thing${problems.length > 1 ? "s" : ""} to look at` : "Everything matches";
   $("say").textContent = order ? `Order ${order}` : "";
   const item = (title, text, ask) => { const li = document.createElement("li"), b = document.createElement("b"); li.className = ask ? "ask" : ""; b.textContent = title; li.append(b, text); return li; };
-  $("list").replaceChildren(...problems.map(p => item(`${p.item}, ${p.kind}`, p.detail, true)), ...ready.map(r => item(r.name, `${r.boxes} boxes, batch ${r.batch}, runs out ${month(r.expiry)}`)));
+  $("list").replaceChildren(...problems.map(p => item(`${p.item}, ${p.kind}`, p.detail, true)), ...ready.map(r => item(r.name, `${r.boxes} boxes, batch ${r.batch}, until ${month(r.expiry)}`)));
+  [...$("list").children].forEach((li, n) => li.style.setProperty("--n", n));
   $("yes").hidden = !ready.length;
-  $("yes").textContent = problems.length ? `Put the other ${ready.length} into stock` : `Yes, put all ${ready.length} into stock`;
-  $("yes").onclick = () => { stock.push(...ready); showStock(); $("yes").hidden = true; $("say").textContent = `Done. ${ready.length} went into stock.${problems.length ? " The rest wait until somebody has looked at the box." : ""}`; };
+  $("yes").textContent = problems.length ? (ready.length > 1 ? `Put the other ${ready.length} into stock` : "Put the good one into stock") : `Yes, put all ${ready.length} into stock`;
+  $("yes").onclick = () => { stock.push(...ready); showStock(); $("yes").hidden = true; $("say").textContent = `Done. ${ready.length} went into stock.${problems.length ? " The rest wait for a person." : ""}`; };
   $("heading").focus({ preventScroll: true });
 }
 

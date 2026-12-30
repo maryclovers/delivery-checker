@@ -3,80 +3,119 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Delivery checker for a medicines store | Clovers Akitoye</title>
+<title>Is this delivery what we ordered? | Clovers Akitoye</title>
 <meta name="description" content="Reads a delivery note from a photo, compares it with the order and asks a person about anything that does not match.">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
-@font-face{font-family:Besley;src:url(besley.woff2) format("woff2");font-weight:400 900;font-display:swap}
-@font-face{font-family:Atkinson;src:url(atkinson-next.woff2) format("woff2");font-weight:200 800;font-display:swap}
-:root{--ground:#e3ebe4;--paper:#f8faf6;--ink:#10302a;--soft:#3f5a53;--rule:#a9bdb2;--green:#1d6a56;--yellow:#ffcc00}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--ground);color:var(--ink);font:400 1.125rem/1.5 Atkinson,Verdana,sans-serif}
-main{max-width:1080px;margin:0 auto;padding:1.5rem 1.25rem 5rem}
-h1,h2,h3{font-family:Besley,Georgia,serif;font-weight:560;line-height:1.1;letter-spacing:-.015em;margin:0;text-wrap:balance}
-h1{font-size:clamp(2.1rem,6vw,3.6rem);max-width:15ch;margin-top:1rem}
-h2{font-size:clamp(1.5rem,3vw,2.1rem)}
-p{max-width:58ch;margin:.7em 0 0}
-a{color:inherit;text-underline-offset:.2em}
-section{margin-top:3rem;border-top:1.5px solid var(--ink);padding-top:1.25rem}
-.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1rem;margin-top:1.2rem}
-.pick button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:.5rem;background:var(--paper);padding:.7rem;border:1.5px solid var(--rule)}
-.pick button:hover,.pick button[aria-pressed=true]{border-color:var(--ink);outline:1.5px solid var(--ink)}
-.pick img{width:100%;aspect-ratio:124/100;object-fit:cover;object-position:top;display:block}
-button:focus-visible,label:focus-within,a:focus-visible{outline:3px solid var(--green)!important;outline-offset:3px}
-.own{display:inline-block;margin-top:1rem;cursor:pointer;text-decoration:underline;text-underline-offset:.2em;padding:.6rem 0}
+/* the same look as maryclovers.github.io. blue means press it, yellow means look at it */
+@font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--tile:#f5f5f7;--ink:#1d1d1f;--soft:#6e6e73;--rule:#d2d2d7;--blue:#0071e3;--link:#0066cc;--yellow:#ffcc00;--round:28px;--ease:cubic-bezier(.2,.8,.2,1);--font:-apple-system,BlinkMacSystemFont,Inter,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);background:#fff;font:400 1.0625rem/1.5 var(--font);letter-spacing:-.018em;-webkit-font-smoothing:antialiased;text-align:center;overflow-x:clip}
+h1,h2{margin:0 auto;text-wrap:balance}
+h1{font-weight:650;font-size:clamp(2.75rem,7vw,5rem);line-height:1.04;letter-spacing:-.035em;max-width:12ch}
+h2{font-weight:600;font-size:clamp(1.9rem,4.2vw,3.25rem);line-height:1.08;letter-spacing:-.03em;max-width:18ch}
+h2:focus{outline:none}
+p{margin:0 auto;max-width:44ch;text-wrap:balance}
+a{color:var(--link);text-decoration:none}
+button,label,a{touch-action:manipulation}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.bar{position:sticky;top:0;z-index:5;height:52px;display:flex;align-items:center;justify-content:space-between;padding-inline:max(20px,calc(50% - 580px));background:rgb(255 255 255/.78);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px)}
+.bar a:first-child{color:var(--ink);font-weight:600;font-size:1.25rem;letter-spacing:-.022em;padding-block:10px}
+.bar a:last-child{font-size:.9375rem;padding-block:12px}
+main{max-width:1080px;margin:0 auto;padding:clamp(44px,7vw,96px) 20px 72px}
+section{margin-top:clamp(56px,8vw,112px)}
+.lead{font-size:clamp(1.1875rem,1.9vw,1.5rem);line-height:1.4;letter-spacing:-.022em;margin-top:1em}
+.hint{font-size:.875rem;color:var(--soft);margin-top:12px}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,20px);margin-top:clamp(32px,5vw,56px)}
+.pick button{all:unset;box-sizing:border-box;cursor:pointer;background:var(--tile);border-radius:clamp(18px,2.4vw,var(--round));padding:clamp(8px,1.4vw,18px);display:grid;gap:10px;align-content:start;font-weight:600;font-size:clamp(.8125rem,1.6vw,1.0625rem);line-height:1.25;transition:transform .35s var(--ease),box-shadow .2s}
+.pick button:active{transform:scale(.97)}
+.pick button[aria-pressed=true]{box-shadow:0 0 0 3px var(--blue)}
+.pick button:focus-visible{box-shadow:0 0 0 3px var(--blue)}
+.pick img{width:100%;aspect-ratio:1;object-fit:cover;object-position:top;display:block;border-radius:clamp(12px,1.6vw,18px)}
+.pick span{padding-bottom:4px}
+.own{position:relative;display:inline-flex;align-items:center;min-height:46px;margin-top:26px;padding:0 22px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--link);color:var(--link);font-weight:500;cursor:pointer;transition:transform .3s var(--ease)}
+.own:active{transform:scale(.97)}
+.own:focus-within{outline:3px solid var(--blue);outline-offset:3px}
 .own input{position:absolute;opacity:0;width:1px;height:1px}
-.say{font-family:Besley,Georgia,serif;font-size:1.25rem;min-height:1.5em}
-ul{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
-li{background:var(--paper);padding:.8rem 1rem;border-left:8px solid var(--green)}
-li.ask{border-left-color:var(--yellow)}
-li b{display:block}
-.go{font:600 1.05rem/1.2 Atkinson,sans-serif;color:var(--paper);background:var(--ink);border:0;padding:1rem 1.3rem;min-height:3.2rem;cursor:pointer;margin-top:1.2rem}
-.go:hover{background:var(--green)}
-table{width:100%;border-collapse:collapse;margin-top:1rem}
-th,td{text-align:left;padding:.6rem .8rem .6rem 0;border-bottom:1px solid var(--rule);vertical-align:top}
-th{font-weight:600;color:var(--soft)}
-td:nth-child(3){white-space:nowrap}
-mark{background:var(--yellow);color:var(--ink);padding:0 .25em}
-.small{font-size:1rem;color:var(--soft)}
-@media(max-width:560px){th:nth-child(2),td:nth-child(2){display:none}}
+
+/* the photo you picked, with a light that runs down it while it is being read */
+.desk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,3vw,40px);align-items:start;background:var(--tile);border-radius:var(--round);padding:clamp(18px,3vw,40px);text-align:left}
+.photo{position:relative;overflow:hidden;border-radius:18px;background:#e8e8ed}
+.photo img{display:block;width:100%;height:auto;max-height:70vh;object-fit:cover;object-position:top}
+.reading .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 38%,rgb(0 113 227/.42) 50%,transparent 51%);animation:read 1.7s cubic-bezier(.45,0,.55,1) infinite alternate}
+@keyframes read{from{transform:translateY(-52%)}to{transform:translateY(50%)}}
+.desk h2{font-size:clamp(1.6rem,3vw,2.25rem);margin:0}
+.desk p{margin:.3em 0 0;color:var(--soft)}
+.meter{height:6px;border-radius:6px;background:#e0e0e5;margin-top:18px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;border-radius:6px;background:var(--blue);transition:width .5s var(--ease)}
+.desk:not(.reading) .meter{display:none}
+#list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+#list li{background:#fff;border-radius:16px;padding:13px 16px;font-size:.9375rem;line-height:1.4;color:var(--soft);animation:up .45s var(--ease) backwards;animation-delay:calc(var(--n)*45ms)}
+#list b{display:block;color:var(--ink);font-weight:600;font-size:1rem}
+#list .ask{background:var(--yellow);color:var(--ink)}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.press{display:inline-flex;align-items:center;justify-content:center;font:500 1.0625rem/1.2 var(--font);letter-spacing:-.018em;color:#fff;background:var(--blue);border:0;border-radius:99px;padding:12px 24px;min-height:48px;margin-top:20px;cursor:pointer;transition:transform .3s var(--ease),background-color .2s}
+.press:active{transform:scale(.97);background:#0060c0}
+[hidden]{display:none!important}
+
+/* the shelf. the longer the bar, the longer it lasts */
+.shelf{list-style:none;margin:clamp(24px,4vw,44px) auto 0;padding:clamp(8px,1.6vw,18px) clamp(16px,2.6vw,32px);max-width:760px;background:var(--tile);border-radius:var(--round);text-align:left}
+.shelf li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:14px 0;border-top:1px solid #e3e3e8}
+.shelf li:first-child{border:0}
+.shelf b{font-weight:600}
+.shelf span{color:var(--soft);font-size:.9375rem;font-variant-numeric:tabular-nums}
+.shelf .life{grid-column:1/-1;height:8px;border-radius:8px;background:#e3e3e8;overflow:hidden;margin-top:6px}
+.shelf .life i{display:block;height:100%;border-radius:8px;background:var(--ink);width:var(--w);animation:grow .7s var(--ease)}
+.shelf .soon i{background:var(--yellow)}
+@keyframes grow{from{width:0}}
+mark{background:var(--yellow);color:var(--ink);border-radius:.28em;padding:0 .26em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.end .lead{margin-bottom:10px}
+
+@media(hover:hover){.press:hover{background:#0077ed}.pick button:hover{transform:translateY(-3px)}a:hover{text-decoration:underline}}
+@media(max-width:700px){.desk{grid-template-columns:minmax(0,1fr)}.photo img{max-height:38vh}}
+@media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<header class="bar"><a href="https://maryclovers.github.io/">Clovers Akitoye</a><a href="https://maryclovers.github.io/projects/">All projects</a></header>
 <main>
-<p class="small" style="margin:0"><a href="https://maryclovers.github.io">Clovers Akitoye</a></p>
 <h1>Is this delivery what we ordered?</h1>
-<p>A van turns up at a medicines store with six boxes and a piece of paper. This reads the paper, compares it with the order, and asks you about anything that does not match. Nothing goes into stock until you say yes.</p>
-<p class="small">The orders, suppliers and batch numbers are made up. The photo is read on your own phone and never leaves it.</p>
+<p class="lead">Pick a photo. It reads, you decide.</p>
 
-<section>
-<h2>Pick a delivery note</h2>
 <div class="pick" id="pick">
 <button type="button" data-photo="PO-7008.jpg" aria-pressed="false"><img src="PO-7008.jpg" alt="A clear photo of a delivery note for order PO-7008"><span>A good photo</span></button>
-<button type="button" data-photo="PO-7035.jpg" aria-pressed="false"><img src="PO-7035.jpg" alt="A photo of a delivery note for order PO-7035"><span>Something is wrong with this one</span></button>
-<button type="button" data-photo="PO-7018_rough.jpg" aria-pressed="false"><img src="PO-7018_rough.jpg" alt="A blurry photo of a delivery note for order PO-7018"><span>A bad photo, and something is wrong</span></button>
+<button type="button" data-photo="PO-7035.jpg" aria-pressed="false"><img src="PO-7035.jpg" alt="A photo of a delivery note for order PO-7035"><span>Something is wrong</span></button>
+<button type="button" data-photo="PO-7018_rough.jpg" aria-pressed="false"><img src="PO-7018_rough.jpg" alt="A blurry photo of a delivery note for order PO-7018"><span>Blurry, and wrong</span></button>
 </div>
-<label class="own">Or use your own photo<input type="file" accept="image/*" id="own"></label>
-<p class="small" style="margin-top:0">It only knows the made-up orders, so one of yours will come back as unknown. That is the right answer.</p>
-</section>
+<label class="own">Use your own photo<input type="file" accept="image/*" id="own"></label>
+<p class="hint">Photos never leave your phone. The orders are made up, so it will not know yours.</p>
 
 <section id="result" hidden>
+<div class="desk" id="desk">
+<div class="photo"><img id="shot" alt="The delivery note you picked"></div>
+<div>
 <h2 id="heading" tabindex="-1">Reading it</h2>
-<p class="say" id="say" aria-live="polite"></p>
+<p id="say" aria-live="polite"></p>
+<div class="meter" aria-hidden="true"><i id="meter"></i></div>
 <ul id="list"></ul>
-<button type="button" class="go" id="yes" hidden></button>
+<button type="button" class="press" id="yes" hidden></button>
+</div>
+</div>
 </section>
 
 <section>
-<h2>What runs out first</h2>
-<p>The stock on the shelf, soonest at the top. <mark>Yellow</mark> means under 6 months.</p>
-<table><thead><tr><th>Medicine</th><th>Batch</th><th>Runs out</th><th>Boxes</th></tr></thead><tbody id="stock"></tbody></table>
+<h2>What runs out first?</h2>
+<ol class="shelf" id="stock"></ol>
+<p class="hint"><mark>Yellow</mark> is under 6 months.</p>
 </section>
 
-<section>
-<h2>How well does it work?</h2>
-<p>I tested it on 50 made-up notes it had never seen, with 41 mistakes hidden in them, and it stopped all 41. The price is that it also asks about things that were fine, 44 times over those 50 notes, mostly because a letter in a batch number was hard to read. I would take a wasted question over the wrong medicine.</p>
-<p><a href="https://github.com/maryclovers/delivery-checker">The code, and what the first test got wrong</a></p>
+<section class="end">
+<h2>41 of 41 mistakes stopped.</h2>
+<p class="lead">On 50 notes it had never seen. <mark>Plus 44 needless questions.</mark></p>
+<a class="press" href="https://github.com/maryclovers/delivery-checker">See the code</a>
 </section>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/tesseract.js@6/dist/tesseract.min.js" defer></script>
