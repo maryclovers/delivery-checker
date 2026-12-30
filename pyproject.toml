@@ -10,7 +10,8 @@ requires-python = ">=3.10"
 dependencies = ["fastapi>=0.115"]
 
 [tool.setuptools]
-packages = ["checker"]
+packages = ["checker", "checker.page"]
 
 [tool.setuptools.package-data]
-checker = ["orders.json", "page/*"]
+checker = ["orders.json"]
+"checker.page" = ["*"]
