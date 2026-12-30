@@ -4,8 +4,6 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt uvicorn
 COPY checker checker
-COPY public public
-COPY serve.py .
 RUN useradd --no-create-home visitor
 USER visitor
-CMD ["uvicorn", "serve:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uvicorn", "checker.web:app", "--host", "0.0.0.0", "--port", "8000"]

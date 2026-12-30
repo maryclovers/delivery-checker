@@ -13,4 +13,4 @@ dependencies = ["fastapi>=0.115"]
 packages = ["checker"]
 
 [tool.setuptools.package-data]
-checker = ["orders.json"]
+checker = ["orders.json", "page/*"]

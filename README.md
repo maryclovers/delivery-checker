@@ -4,7 +4,7 @@ A van pulls up at the back of a pharmacy store with six boxes and a piece of pap
 
 So I built something that reads a photo of the paper, compares it with the order and asks a person about anything that does not match. Nothing goes into stock until somebody says yes.
 
-The orders and suppliers are made up.
+[Try it on your phone](https://delivery-checker-one.vercel.app). There are three photos to pick from. The orders and suppliers are made up.
 
 ## Does it work?
 
@@ -36,7 +36,7 @@ I drew these notes on a computer. Real ones have coffee on them, handwriting, st
 
 ```bash
 pip install -r requirements-dev.txt        # and install tesseract
-uvicorn serve:app                          # the page, on localhost:8000
+uvicorn checker.web:app                    # the page, on localhost:8000
 python make_notes.py second && python evaluate.py second
 python -m pytest
 ```

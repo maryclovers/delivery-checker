@@ -99,5 +99,12 @@ def test_a_nasty_note_does_not_hang_it(nasty):
 def test_real_photos_still_read():
     from PIL import Image
     from checker.photo import words
-    text = words(Image.open(ROOT / "public/PO-7008.jpg"))
+    text = words(Image.open(ROOT / "checker/page/PO-7008.jpg"))
     assert compare(read_note(text, web.ORDERS), web.ORDERS, TODAY)["problems"] == []
+
+
+def test_the_page_comes_up_and_does_not_get_in_the_way_of_the_checks():
+    visitor = TestClient(web.app)
+    assert "delivery" in visitor.get("/").text.lower()
+    assert visitor.get("/page.js").status_code == 200
+    assert visitor.get("/api/health").json()["ok"]

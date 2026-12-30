@@ -1,8 +1,0 @@
-notes
-tests
-.github
-Dockerfile
-make_notes.py
-evaluate.py
-serve.py
-requirements-dev.txt

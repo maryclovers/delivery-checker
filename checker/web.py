@@ -8,9 +8,11 @@ import sys
 import time
 from collections import defaultdict, deque
 from datetime import date
+from pathlib import Path
 
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from checker.compare import compare
@@ -72,3 +74,7 @@ def check(note: Note):
     result = compare(read, ORDERS, TODAY)
     note_down("checked", matched=read["order"] in ORDERS, lines=len(read["rows"]), problems=len(result["problems"]))
     return {"order": read["order"], "lines": len(read["rows"]) + len(read["unread"]), **result}
+
+
+# the page itself. this goes last, so it only gets what /api did not want
+app.mount("/", StaticFiles(directory=Path(__file__).parent / "page", html=True))
