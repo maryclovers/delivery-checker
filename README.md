@@ -1,4 +1,4 @@
-# Delivery checker for a medicines store
+# Medicines Delivery Checker
 
 A van pulls up at the back of a pharmacy store with six boxes and a piece of paper. Somebody has to check that paper against the order before anything goes on a shelf. Is it the right strength, is it the right batch, does it run out next month? I spent part of my internship year at the Central Medical Stores in Abuja, so this is the job I had in mind. It really matters, because a box of Warfarin 5mg looks an awful lot like a box of Warfarin 1mg.
 
