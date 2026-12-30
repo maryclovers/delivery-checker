@@ -1,0 +1,92 @@
+[
+ {
+  "note": "PO-1001",
+  "kind": "short expiry",
+  "item": "Omeprazole 20mg capsules"
+ },
+ {
+  "note": "PO-1001",
+  "kind": "wrong quantity",
+  "item": "Metformin 500mg tablets"
+ },
+ {
+  "note": "PO-1004",
+  "kind": "wrong quantity",
+  "item": "Paracetamol 500mg tablets"
+ },
+ {
+  "note": "PO-1005",
+  "kind": "short expiry",
+  "item": "Metformin 500mg tablets"
+ },
+ {
+  "note": "PO-1005",
+  "kind": "missing",
+  "item": "Ceftriaxone 1g injection"
+ },
+ {
+  "note": "PO-1009",
+  "kind": "missing",
+  "item": "Doxycycline 100mg capsules"
+ },
+ {
+  "note": "PO-1010",
+  "kind": "wrong strength",
+  "item": "Levothyroxine 25mcg tablets"
+ },
+ {
+  "note": "PO-1010",
+  "kind": "wrong quantity",
+  "item": "Atorvastatin 40mg tablets"
+ },
+ {
+  "note": "PO-1011",
+  "kind": "short expiry",
+  "item": "Doxycycline 100mg capsules"
+ },
+ {
+  "note": "PO-1012",
+  "kind": "not ordered",
+  "item": "Warfarin 1mg tablets"
+ },
+ {
+  "note": "PO-1013",
+  "kind": "missing",
+  "item": "Furosemide 40mg tablets"
+ },
+ {
+  "note": "PO-1014",
+  "kind": "wrong quantity",
+  "item": "Amoxicillin 250mg capsules"
+ },
+ {
+  "note": "PO-1014",
+  "kind": "missing",
+  "item": "Ramipril 5mg capsules"
+ },
+ {
+  "note": "PO-1015",
+  "kind": "missing",
+  "item": "Amlodipine 5mg tablets"
+ },
+ {
+  "note": "PO-1019",
+  "kind": "not ordered",
+  "item": "Amlodipine 5mg tablets"
+ },
+ {
+  "note": "PO-1019",
+  "kind": "short expiry",
+  "item": "Ibuprofen 400mg tablets"
+ },
+ {
+  "note": "PO-1020",
+  "kind": "wrong strength",
+  "item": "Amlodipine 10mg tablets"
+ },
+ {
+  "note": "PO-1020",
+  "kind": "not ordered",
+  "item": "Ramipril 2.5mg capsules"
+ }
+]
