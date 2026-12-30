@@ -20,6 +20,9 @@ def number(text):
 def expiry(text):
     """03/2028 or MAR 2028. a pack is good until the last day of that month."""
     text = (text or "").strip().upper()
+    # a faint 0 comes out as a 6. there is no month 62 and no year 2628, so those can only be 02 and 2028
+    text = re.sub(r"^6(?=[1-9]\D)", "0", text)
+    text = re.sub(r"26(?=\d\d$)", "20", text) if re.search(r"26\d\d$", text) else text
     named = re.match(r"([A-Z0-9]{3})[\s./-]*([0-9OSIBZ]{4})$", text)
     if named:
         close = max(MONTHS, key=lambda m: SequenceMatcher(None, m, named[1]).ratio())
@@ -56,7 +59,7 @@ def read_note(text, orders):
     every row is  name | batch | expiry | boxes. anything i cannot read stays empty, and an empty box is a question for a person.
     """
     order_number = None
-    for found in re.findall(r"P[O0D][\s\-—–:.]*([0-9OSIBZl|]{4})", text):
+    for found in re.findall(r"P[O0D]{1,2}[\s\-—–:.]*([0-9OSIBZl|]{4})", text):
         guess = f"PO-{number(found):04d}"
         order_number = guess if guess in orders else order_number or guess
     order = orders.get(order_number)
@@ -73,7 +76,8 @@ def read_note(text, orders):
         words = front.split()
         if len(words) < 2:
             continue
-        words = [re.sub(r"^[lI](?=m?c?g$)", "1", w) for w in words]  # lg on a medicine is 1g
+        # lg on a medicine is 1g, and Smg is 5mg. there is no other way to read those
+        words = [re.sub(r"^S[mn]g$", "5mg", re.sub(r"^[lI](?=m?c?g$)", "1", w)) for w in words]
         name, batch = " ".join(words[:-1]), re.sub(r"[^A-Za-z0-9]", "", words[-1]).upper()
         rows.append({"name": name, "batch": batch, "expiry": expiry(ends[1]), "expiry_text": ends[1].strip(), "boxes": number(ends[2]), "line": line})
     return {"order": order_number, "rows": rows, "unread": unread}

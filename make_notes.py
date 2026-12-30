@@ -2,6 +2,7 @@
 
 python make_notes.py practice    20 notes i was allowed to look at while i built it
 python make_notes.py final       50 notes for the real test, with different orders and different mistakes
+python make_notes.py second      50 more, for after i fixed what the first 50 showed me
 """
 import json
 import random
@@ -101,7 +102,7 @@ def draw(number, rows, supplier, rough, rng):
 
 
 def main(which):
-    seed, first, count = {"practice": (1, 1001, 20), "final": (2027, 5001, 50)}[which]
+    seed, first, count = {"practice": (1, 1001, 20), "final": (2027, 5001, 50), "second": (2028, 7001, 50)}[which]
     rng = random.Random(seed)
     folder = HERE / "notes" / which
     folder.mkdir(parents=True, exist_ok=True)
