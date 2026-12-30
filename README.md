@@ -43,4 +43,4 @@ python -m pytest
 
 `evaluate.py final` runs the first 50 again. It scores better now than it did that day, because the fixes came from it, which is exactly why I do not count it.
 
-Built by Clovers Akitoye with AI-assisted development. The reading uses [Tesseract](https://github.com/tesseract-ocr/tesseract) and [tesseract.js](https://github.com/naptha/tesseract.js).
+Built by Clovers Akitoye. The reading uses [Tesseract](https://github.com/tesseract-ocr/tesseract) and [tesseract.js](https://github.com/naptha/tesseract.js).
