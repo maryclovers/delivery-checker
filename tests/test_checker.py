@@ -6,7 +6,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
-import api.index as web
+import checker.web as web
 from checker.compare import compare
 from checker.read import expiry, number, read_note, settle
 
